@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.DS_Store
+
+# Віртуальні оточення
+.venv/
+venv/
+ENV/
+env/
+
+# Інструменти/кеші
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
